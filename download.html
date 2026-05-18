@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>下载知识库 - 倪海厦学术传承</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .download-section {
+            padding: 120px 0 80px;
+            min-height: 100vh;
+        }
+        .download-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .download-card {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .download-icon {
+            font-size: 5rem;
+            color: #8B0000;
+            margin-bottom: 2rem;
+        }
+        .download-title {
+            font-size: 2.5rem;
+            color: #8B0000;
+            margin-bottom: 1rem;
+        }
+        .download-desc {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+        .limited-offer {
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            color: #8B0000;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            font-weight: bold;
+            font-size: 1.3rem;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #8B0000, #A52A2A);
+            color: white;
+            padding: 15px 50px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(139,0,0,0.3);
+            margin: 1rem;
+        }
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(139,0,0,0.4);
+            background: linear-gradient(135deg, #A52A2A, #8B0000);
+        }
+        .download-btn i {
+            margin-right: 10px;
+        }
+        .file-info {
+            background: #f9f9f9;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-top: 2rem;
+            text-align: left;
+        }
+        .file-info h3 {
+            color: #8B0000;
+            margin-bottom: 1rem;
+        }
+        .file-info ul {
+            list-style: none;
+            padding: 0;
+        }
+        .file-info li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+            color: #666;
+        }
+        .file-info li:last-child {
+            border-bottom: none;
+        }
+        .file-info i {
+            color: #8B0000;
+            margin-right: 10px;
+        }
+        .notice {
+            background: #fff3cd;
+            border-left: 4px solid #FFD700;
+            padding: 1rem;
+            margin-top: 2rem;
+            border-radius: 5px;
+            text-align: left;
+        }
+        .notice h4 {
+            color: #8B0000;
+            margin-bottom: 0.5rem;
+        }
+        .notice p {
+            color: #666;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-dragon"></i>
+                <span>倪海厦学术传承</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="index.html#biography">生平</a></li>
+                <li><a href="index.html#achievements">成就</a></li>
+                <li><a href="cases.html">临床案例</a></li>
+                <li><a href="download.html" class="active download-btn">下载知识库</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 下载区域 -->
+    <section class="download-section">
+        <div class="download-container">
+            <div class="download-card">
+                <div class="download-icon">
+                    <i class="fas fa-file-archive"></i>
+                </div>
+                <h2 class="download-title">倪海厦知识体系 Skill</h2>
+                <p class="download-desc">
+                    本知识库包含倪海厦先生毕生学术精华，涵盖人纪五大经典、天纪三门、临床医案等完整内容。
+                </p>
+                
+                <div class="limited-offer">
+                    <i class="fas fa-clock"></i> 限时免费下载 <i class="fas fa-gift"></i>
+                </div>
+                
+                <a href="nihaisha-legacy.skill" download class="download-btn">
+                    <i class="fas fa-download"></i> 立即下载
+                </a>
+                
+                <div class="file-info">
+                    <h3><i class="fas fa-info-circle"></i> 文件信息</h3>
+                    <ul>
+                        <li><i class="fas fa-file"></i> <strong>文件名：</strong>nihaisha-legacy.skill</li>
+                        <li><i class="fas fa-weight"></i> <strong>文件大小：</strong>102 KB</li>
+                        <li><i class="fas fa-calendar"></i> <strong>版本：</strong>v1.0 (2026-05-18)</li>
+                        <li><i class="fas fa-book"></i> <strong>内容：</strong>人纪天纪完整知识体系</li>
+                        <li><i class="fas fa-layer-group"></i> <strong>包含：</strong>核心框架 + 8个核心理论文件</li>
+                    </ul>
+                </div>
+                
+                <div class="notice">
+                    <h4><i class="fas fa-exclamation-triangle"></i> 使用说明</h4>
+                    <p>1. 本文件为 OpenClaw Skill 格式，需配合 OpenClaw 使用。</p>
+                    <p>2. 将下载的 .skill 文件通过 OpenClaw 的 Skill 管理界面安装。</p>
+                    <p>3. 安装后，OpenClaw 将加载倪海厦知识体系，可用于中医诊断、命理预测等场景。</p>
+                    <p>4. 本下载为限时免费，截止日期另行通知。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>倪海厦学术传承</h3>
+                    <p>传承中医精髓，弘扬传统文化。</p>
+                </div>
+                <div class="footer-section">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="index.html#biography">生平</a></li>
+                        <li><a href="index.html#achievements">成就</a></li>
+                        <li><a href="cases.html">临床案例</a></li>
+                        <li><a href="download.html">下载知识库</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>联系我们</h3>
+                    <p><i class="fas fa-envelope"></i> 18914131200@189.cn</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 倪海厦学术传承. 纪念倪海厦先生（1954-2012）。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
